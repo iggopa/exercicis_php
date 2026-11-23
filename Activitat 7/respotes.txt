@@ -1,0 +1,6 @@
+1. Perquè cada recàrrega executa el fitxer des de zero i la variable $visites es torna a inicialitzar.
+2. Perquè la cookie encara no existia i no està disponible fins a la següent petició.
+3. La cookie PHPSESSID guarda l'identificador de la sessió, que correspon al fitxer sess_ on es guarden les dades.
+4. Perquè les cookies s'envien a les capçaleres HTTP abans del contingut. Si no, surt l'avís "Cannot modify header information - headers already sent".
+5. Perquè l'usuari pot veure i modificar les cookies, mentre que les dades de la sessió es guarden al servidor.
+6. Perquè la finestra d'incògnit no comparteix les cookies ni la sessió amb la finestra normal, i es crea una sessió nova.
