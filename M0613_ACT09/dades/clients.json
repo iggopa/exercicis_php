@@ -1,0 +1,50 @@
+[
+    {
+        "nom": "Romina",
+        "cognoms": "Pagniello",
+        "naixement": "1975-01-30",
+        "telefon": "623366875",
+        "correu": "rpagniello@gmail.com",
+        "correu2": "rpagniello@gmail.com",
+        "user": "romi75",
+        "carrer": "Rambla, 3",
+        "poblacio": "Sabadell",
+        "codiPostal": "08202",
+        "tipus": "professor",
+        "origen": "xarxes",
+        "butlleti": "Si",
+        "condicions": "Si"
+    },
+    {
+        "nom": "Ignacio",
+        "cognoms": "González Pagniello",
+        "naixement": "2006-11-15",
+        "telefon": "623366875",
+        "correu": "gignacio2006@gmail.com",
+        "correu2": "gignacio2006@gmail.com",
+        "user": "nachito15",
+        "carrer": "Rambla, 3",
+        "poblacio": "Sabadell",
+        "codiPostal": "08202",
+        "tipus": "estudiant",
+        "origen": "amics",
+        "butlleti": "Si",
+        "condicions": "Si"
+    },
+    {
+        "nom": "Sebastián",
+        "cognoms": "González Sartini",
+        "naixement": "1972-01-05",
+        "telefon": "623366875",
+        "correu": "sebastianxgonzalez.sg@gmail.com",
+        "correu2": "sebastianxgonzalez.sg@gmail.com",
+        "user": "cebolla72",
+        "carrer": "Rambla, 3",
+        "poblacio": "Sabadell",
+        "codiPostal": "08202",
+        "tipus": "desenvolupador",
+        "origen": "xarxes",
+        "butlleti": "Si",
+        "condicions": "Si"
+    }
+]
