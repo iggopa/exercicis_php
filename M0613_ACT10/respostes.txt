@@ -1,0 +1,6 @@
+1. Una classe és una plantilla mentre que un objecte és una instància d'aquesta plantilla.
+2. Per protegir les dades i controlar com s'hi accedeix.
+3. Dona error si el constructor necessita més paràmetres. Amb un array no passava perquè no hi ha validacions ni estructura fixa.
+4. desDeArray() és estàtic perquè crea un objecte sense tenir-ne cap. nomComplet() necessita les dades d’un objecte concret.
+5. Perquè el canvi es va fer a la classe Client i les funcions continuen utilitzant els seus mètodes públics.
+6. JSON, perquè permet guardar objectes complets i evita convertir manualment les dades com amb arrays o CSV.

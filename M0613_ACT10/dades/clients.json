@@ -1,0 +1,23 @@
+[
+    {
+        "nom": "Ignacio",
+        "cognoms": "González Pagniello",
+        "correu": "gignacio2006@gmail.com",
+        "telefon": "623366875",
+        "poblacio": "Sabadell"
+    },
+    {
+        "nom": "Romina",
+        "cognoms": "Pagniello",
+        "correu": "rpagniello@gmail.com",
+        "telefon": "623366875",
+        "poblacio": "Sabadell"
+    },
+    {
+        "nom": "Sebastián",
+        "cognoms": "González Sartini",
+        "correu": "sebastianxgonzalez.sg@gmail.com",
+        "telefon": "623366875",
+        "poblacio": "Sabadell"
+    }
+]
